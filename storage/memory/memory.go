@@ -59,7 +59,6 @@ func (s *Store) Init(_ context.Context) error {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 
-	s.initLocked()
 	return nil
 }
 
